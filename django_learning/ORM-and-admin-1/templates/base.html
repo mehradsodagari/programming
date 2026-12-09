@@ -74,7 +74,9 @@
                 <a href="">Blog</a>
                 <ul>
                   <li><a href="{% url 'blog:index' %}">Blog Home</a></li>
+                  {% comment %}
                   <li><a href="{% url 'blog:single' %}">Blog Single</a></li>
+                  {% endcomment %}
                 </ul>
               </li>
               <li><a href="{% url 'website:contact' %}">Contact</a></li>

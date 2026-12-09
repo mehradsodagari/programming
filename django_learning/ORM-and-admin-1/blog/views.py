@@ -10,7 +10,7 @@ def single_view(request,id):
     post = get_object_or_404(Post, id=id)
 
     Post.objects.filter(id=post.id).update(
-        counted_view=F('counted_view') + 1
+        counted_views=F('counted_views') + 1
     )
 
     post.refresh_from_db()
